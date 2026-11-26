@@ -1,0 +1,36 @@
+{
+  "name": "TraceMonitor",
+  "version": "0.1.0",
+  "description": "Live memory and health monitoring for Trace workbench. Report RAM, heap, stack, loop timing and uptime over serial so the Trace browser workbench can display live metrics. Supports ESP8266 and ESP32 with zero-code auto-start (-D TRACE_MONITOR_AUTO=1).",
+  "keywords": [
+    "trace",
+    "monitor",
+    "memory",
+    "heap",
+    "debug",
+    "esp8266",
+    "esp32"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Ammar-Ishfaq/TraceMonitor.git"
+  },
+  "license": "Apache-2.0",
+  "frameworks": "arduino",
+  "platforms": [
+    "espressif8266",
+    "espressif32"
+  ],
+  "export": {
+    "include": [
+      "src/*",
+      "examples/*",
+      "library.*",
+      "README.md",
+      "LICENSE"
+    ]
+  },
+  "build": {
+    "libArchive": false
+  }
+}
