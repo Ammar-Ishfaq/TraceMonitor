@@ -1,6 +1,9 @@
 # TraceMonitor
 
-Live memory and health monitoring library for the Trace browser workbench.
+Live memory and health monitoring library for the [Trace browser workbench](https://ammar-ishfaq.github.io/Trace/).
+
+**▶ Open Trace: [ammar-ishfaq.github.io/Trace](https://ammar-ishfaq.github.io/Trace/)** (Chrome or Edge), connect your board, and the Memory Profiler shows the live charts.
+
 TraceMonitor runs on ESP8266 and ESP32 and prints a single `@trace` line over serial every interval so Trace can show live RAM, heap, stack, loop timing and uptime charts.
 
 ## What it reports

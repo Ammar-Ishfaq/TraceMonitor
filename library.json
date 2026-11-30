@@ -11,6 +11,7 @@
     "esp8266",
     "esp32"
   ],
+  "homepage": "https://ammar-ishfaq.github.io/Trace/",
   "repository": {
     "type": "git",
     "url": "https://github.com/Ammar-Ishfaq/TraceMonitor.git"
